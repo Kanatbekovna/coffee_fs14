@@ -1,0 +1,46 @@
+.sidebar {
+  padding: 150px 40px;
+  width: 330px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 25px;
+  background: #fff;
+  transition: transform 0.8s ease-in;
+  a {
+    width: 80%;
+    padding: 7px 10px;
+    border-radius: 7px;
+  }
+  a:focus {
+    color: black;
+    font-weight: 700;
+    background: rgb(214, 210, 210);
+  }
+  a:hover {
+    background: rgb(214, 210, 210);
+  }
+  .open {
+    background: red;
+    position: fixed;
+    left: 330px;
+    top: 50%;
+    padding: 10px 6px;
+    cursor: pointer;
+    border-radius: 0 10px 10px 0;
+    color: #fff;
+    background: #0000007b;
+  }
+}
+
+.closed {
+  transform: translateX(-100%);
+}
+
+.opened {
+  transform: translateX(0);
+}

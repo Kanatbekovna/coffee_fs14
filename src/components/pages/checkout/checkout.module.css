@@ -1,0 +1,19 @@
+.container {
+  padding-block: 50px;
+  .mainContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    form {
+      width: 100%;
+      .cvc {
+        width: 70px;
+      }
+      select{
+        padding: 15px 2px;
+        border-radius: 8px;
+      }
+    }
+  }
+}

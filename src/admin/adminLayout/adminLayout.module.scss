@@ -1,0 +1,14 @@
+.container {
+  padding-block: 40px;
+  .mainContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .sidebar {
+      width: 330px;
+    }
+    main {
+      flex: 1;
+    }
+  }
+}

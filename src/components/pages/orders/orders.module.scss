@@ -1,0 +1,51 @@
+.container {
+  padding-block: 40px;
+  .mainContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    .list {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 20px;
+      width: 100%;
+      .card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 80%;
+        background: #d9d9d9;
+        padding: 15px 20px;
+        img {
+          width: 240px;
+          height: 150px;
+        }
+        .title {
+          display: flex;
+          align-items: start;
+          flex-direction: column;
+          gap: 14px;
+        }
+        .btns {
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          gap: 14px;
+          .deleteBtn {
+            background: red;
+            width: 100%;
+            cursor: pointer;
+          }
+          .counter {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+}
